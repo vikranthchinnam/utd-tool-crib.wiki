@@ -1,5 +1,5 @@
 # Content
-- [Platforms](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki/_edit#platforms)
+- [Platforms](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#platforms)
 - [Programming Languages](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#programming-languages)
 - [Front-End Development](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#front-end-development)
 - [Back-end Development](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#back-end-development)
