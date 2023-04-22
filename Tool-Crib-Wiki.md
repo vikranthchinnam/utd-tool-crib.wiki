@@ -12,11 +12,11 @@
 - [Learn](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#learn)
 
 # How to Start App
-first open 2 terminal and run this command 'json-server --watch db.json --port 8000'
+First open 2 terminal and run this command 'json-server --watch db.json --port 8000'
 
-if that doesn't work then try 'npm install -g json-server' and run this command 'json-server --watch db.json --port 8000'
+If that doesn't work then try 'npm install -g json-server' and run this command 'json-server --watch db.json --port 8000'
 
-if the install returns error then do 'sudo npm install -g json-server' and run this command 'json-server --watch db.json --port 8000'
+If the install returns error then do 'sudo npm install -g json-server' and run this command 'json-server --watch db.json --port 8000'
 
 Then in the second terminal run npm start, to start seeing the progress.
 
