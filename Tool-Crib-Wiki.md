@@ -7,24 +7,32 @@
 - [Development Environment](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#development-environment)
 - [Databases](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#databases)
 - [Learn](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#learn)
+
 # Platforms
-- Node.js
+- [Node.js](https://nodejs.org/) - an open-source, cross-platform JavaScript runtime environment.
+
 # Programming Languages
 - JavaScript
-- React
+- [React](https://react.dev/) - a JavaScript library for building user interfaces
+
 # Front-End Development
 - HTML/CSS
-- React
+- [React](https://react.dev/) - a JavaScript library for building user interfaces
+
 # Back-end Development
 - JavaScript
 # Editors
-- Visual Studio Code
+- [Visual Studio Code](https://code.visualstudio.com/) - a code editor redefined and optimized for building and debugging modern web and cloud applications
+
 # Development Environment
-- Github/Github Desktop
+- [GitHub](https://github.com/)
+- [GitHub Desktop](https://desktop.github.com/) - an application that enables you to interact with GitHub using a GUI instead of the command line or a web browser
+
 # Databases
-- MySQL
+- [MySQL](https://www.mysql.com/) - a relational database management system
+
 # Learn
-- Youtube tutorials
+- YouTube tutorials
 - EPICS Workshops
 
 
