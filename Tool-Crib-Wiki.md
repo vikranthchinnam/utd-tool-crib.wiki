@@ -1,12 +1,12 @@
 # Content
 - [Platforms](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#platforms)
-- [Programming Languages](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#programming-languages)
-- [Front-End Development](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#front-end-development)
-- [Back-end Development](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#back-end-development)
-- [Editors](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#editors)
-- [Development Environment](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#development-environment)
-- [Databases](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#databases)
-- [Learn](https://github.com/vikranthchinnam/utd-tool-crib/wiki/_new#learn)
+- [Programming Languages](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#programming-languages)
+- [Front-End Development](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#front-end-development)
+- [Back-end Development](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#back-end-development)
+- [Editors](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#editors)
+- [Development Environment](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#development-environment)
+- [Databases](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#databases)
+- [Learn](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#learn)
 
 # Platforms
 - [Node.js](https://nodejs.org/) - an open-source, cross-platform JavaScript runtime environment.
