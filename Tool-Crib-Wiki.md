@@ -1,3 +1,5 @@
+![Tool Crib](https://user-images.githubusercontent.com/124109498/233768144-55deaefd-1a05-4c4d-bd3f-d8633bbadeb2.png)
+
 # Content
 - [Platforms](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#platforms)
 - [Programming Languages](https://github.com/vikranthchinnam/utd-tool-crib/wiki/Tool-Crib-Wiki#programming-languages)
