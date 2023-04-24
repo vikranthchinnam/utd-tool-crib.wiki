@@ -43,7 +43,7 @@
   - [Beginners CRUD Tutorial - ReactJS, MySQL, NodeJS](https://www.youtube.com/watch?v=re3OIOr9dJI)
   - [All The JavaScript You Need To Know For React](https://www.youtube.com/watch?v=m55PTVUrlnA)
   - [Learn The MERN Stack - Express & MongoDB Rest API](https://www.youtube.com/watch?v=-0exw-9YJBo)
-- EPICS Workshops
+- EPICS Workshops - Workshops provided by UTDesign EPICS to teach students a variety of skills that could be useful for their team's project
 
 
 
