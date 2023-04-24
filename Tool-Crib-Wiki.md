@@ -35,6 +35,14 @@
 
 # Learn
 - YouTube tutorials
+  - [HTML & CSS Full Course - Beginner to Pro](https://youtu.be/G3e-cpL7ofc)
+  - [Learn DOM Manipulation In 18 Minutes](https://youtu.be/y17RuWkWdn8)
+  - [JavaScript Tutorial for Beginners: Learn JavaScript in 1 Hour](https://youtu.be/W6NZfCO5SIk)
+  - [Learn React JS with Project in 2 Hours  | React Tutorial for Beginners](https://www.youtube.com/watch?v=0riHps91AzE)
+  - [Figma UI Design Tutorial: Get Started in Just 24 Minutes! (2022)](https://www.youtube.com/watch?v=FTFaQWZBqQ8)
+  - [Beginners CRUD Tutorial - ReactJS, MySQL, NodeJS](https://www.youtube.com/watch?v=re3OIOr9dJI)
+  - [All The JavaScript You Need To Know For React](https://www.youtube.com/watch?v=m55PTVUrlnA)
+  - [Learn The MERN Stack - Express & MongoDB Rest API](https://www.youtube.com/watch?v=-0exw-9YJBo)
 - EPICS Workshops
 
 
